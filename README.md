@@ -1998,3 +1998,12 @@ be
 
 * Some of the python libraries were cut-and-pasted from [vinta](https://github.com/vinta/awesome-python)
 * References for Go were mostly cut-and-pasted from [gopherdata](https://github.com/gopherdata/resources/tree/master/tooling)
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: própria do projeto (ver o arquivo LICENSE) (mantida sem alterações).
+
+**Fonte original:** https://github.com/josephmisiti/awesome-machine-learning
